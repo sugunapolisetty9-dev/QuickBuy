@@ -1,0 +1,294 @@
+/* ============================= */
+/* PRODUCT ITEM */
+/* ============================= */
+
+.product-item {
+  list-style-type: none;
+
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+
+  height: 100%;
+}
+
+
+/* ============================= */
+/* PRODUCT LINK */
+/* ============================= */
+
+.link-item {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  height: 100%;
+
+  text-decoration: none;
+
+  box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* PRODUCT IMAGE */
+/* ============================= */
+
+.thumbnail {
+  display: block;
+
+  width: 100%;
+  height: 160px;
+
+  object-fit: cover;
+
+  border-radius: 6px;
+
+  box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* PRODUCT TITLE */
+/* ============================= */
+
+.title {
+  color: #171f46;
+
+  font-family: 'Roboto', sans-serif;
+
+  font-size: 20px;
+  font-weight: 500;
+
+  line-height: 1.3;
+
+  margin: 14px 0 6px;
+
+  /*
+   * Reserve space for exactly 2 lines.
+   * So short and long names have the same height.
+   */
+  height: calc(20px * 1.3 * 2);
+
+  overflow: hidden;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+
+  overflow-wrap: break-word;
+}
+
+
+/* ============================= */
+/* BRAND */
+/* ============================= */
+
+.brand {
+  color: #594d6d;
+
+  font-family: 'Roboto', sans-serif;
+
+  font-size: 16px;
+
+  line-height: 1.3;
+
+  /*
+   * Reserve one line for brand.
+   */
+  height: calc(16px * 1.3);
+
+  margin: 0;
+
+  overflow: hidden;
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+
+/* ============================= */
+/* PRODUCT DETAILS */
+/* ============================= */
+
+.product-details {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+
+  margin-top: 10px;
+
+  box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* PRICE */
+/* ============================= */
+
+.price {
+  color: #171f46;
+
+  font-family: 'Roboto', sans-serif;
+
+  font-size: 17px;
+  font-weight: 700;
+
+  line-height: 1.3;
+
+  margin: 0;
+}
+
+
+/* ============================= */
+/* RATING */
+/* ============================= */
+
+.rating-container {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  background-color: #32cd32;
+
+  border-radius: 6px;
+
+  padding: 8px 12px;
+
+  flex-shrink: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* RATING TEXT */
+/* ============================= */
+
+.rating {
+  color: #ffffff;
+
+  font-family: 'Roboto', sans-serif;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  margin: 0 4px 0 0;
+}
+
+
+/* ============================= */
+/* STAR */
+/* ============================= */
+
+.star {
+  width: 18px;
+  height: 18px;
+
+  margin: 0;
+}
+
+
+/* ============================= */
+/* TABLET */
+/* ============================= */
+
+@media screen and (min-width: 600px) {
+
+  .thumbnail {
+    height: 220px;
+  }
+
+  .title {
+    font-size: 21px;
+
+    height: calc(21px * 1.3 * 2);
+  }
+
+  .brand {
+    font-size: 17px;
+
+    height: calc(17px * 1.3);
+  }
+
+  .price {
+    font-size: 18px;
+  }
+
+  .rating-container {
+    padding: 8px 14px;
+  }
+
+  .rating {
+    font-size: 15px;
+  }
+
+  .star {
+    width: 19px;
+    height: 19px;
+  }
+}
+
+
+/* ============================= */
+/* DESKTOP */
+/* ============================= */
+
+@media screen and (min-width: 1024px) {
+
+  .thumbnail {
+    height: 250px;
+  }
+
+  .title {
+    font-size: 22px;
+
+    height: calc(22px * 1.3 * 2);
+
+    margin-top: 18px;
+  }
+
+  .brand {
+    font-size: 18px;
+
+    height: calc(18px * 1.3);
+  }
+
+  .price {
+    font-size: 18px;
+  }
+
+  .rating-container {
+    padding: 8px 16px;
+  }
+
+  .rating {
+    font-size: 16px;
+  }
+
+  .star {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+
+/* ============================= */
+/* LARGE DESKTOP */
+/* ============================= */
+
+@media screen and (min-width: 1400px) {
+
+  .thumbnail {
+    height: 280px;
+  }
+}

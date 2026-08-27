@@ -1,0 +1,424 @@
+/* ================================= */
+/* HEADER */
+/* ================================= */
+
+.nav-header {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  border-bottom: 1px solid rgb(243, 243, 243);
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 767px) {
+  .nav-header {
+    flex-direction: column;
+    align-items: center;
+    border-bottom: none;
+  }
+}
+
+
+/* ================================= */
+/* REMOVE LINK UNDERLINES */
+/* ================================= */
+
+.custom-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.custom-link:link,
+.custom-link:visited,
+.custom-link:hover,
+.custom-link:active {
+  text-decoration: none;
+}
+
+
+/* ================================= */
+/* LOGO */
+/* ================================= */
+
+.project-title-nav {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #32cd32;
+  text-align: center;
+  line-height: 1.2;
+  margin: 0;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.project-title-nav:hover {
+  color: #28a928;
+}
+
+
+/* ================================= */
+/* HEADER CONTENT */
+/* ================================= */
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 90%;
+  max-width: 1110px;
+
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 767px) {
+  .nav-content {
+    flex-direction: column;
+    width: 100%;
+    padding: 15px 20px;
+  }
+}
+
+
+/* ================================= */
+/* MOBILE LOGO + LOGOUT */
+/* ================================= */
+
+.nav-bar-mobile-logo-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .nav-bar-mobile-logo-container {
+    display: none;
+  }
+}
+
+
+/* ================================= */
+/* DESKTOP NAVIGATION */
+/* ================================= */
+
+.nav-bar-large-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  max-width: 1110px;
+}
+
+@media screen and (max-width: 767px) {
+  .nav-bar-large-container {
+    display: none;
+  }
+}
+
+
+/* ================================= */
+/* DESKTOP MENU */
+/* ================================= */
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+
+  flex: 1;
+
+  list-style-type: none;
+
+  margin: 0;
+  padding: 0;
+}
+
+@media screen and (max-width: 767px) {
+  .nav-menu {
+    display: none;
+  }
+}
+
+
+/* ================================= */
+/* DESKTOP MENU LINK */
+/* ================================= */
+
+.nav-menu .custom-link {
+  display: block;
+  text-decoration: none;
+  color: #475569;
+}
+
+.nav-menu-item {
+  font-family: 'Roboto', sans-serif;
+
+  margin: 0 10px;
+  padding: 8px 5px;
+
+  font-weight: 500;
+  font-size: 16px;
+
+  color: #475569;
+
+  cursor: pointer;
+
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-menu-item:hover {
+  color: #32cd32;
+}
+
+
+/* ================================= */
+/* OLD NAV LINK */
+/* ================================= */
+
+.nav-link {
+  display: flex;
+  align-items: center;
+
+  text-decoration: none;
+
+  color: #475569;
+}
+
+
+/* ================================= */
+/* MOBILE MENU */
+/* ================================= */
+
+.nav-menu-mobile {
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .nav-menu-mobile {
+    display: none;
+  }
+}
+
+
+/* ================================= */
+/* MOBILE MENU LIST */
+/* ================================= */
+
+.nav-menu-list-mobile {
+  display: flex;
+  flex-direction: row;
+
+  justify-content: space-around;
+  align-items: center;
+
+  width: 100%;
+  height: 65px;
+
+  background-color: #e6f6ff;
+
+  list-style-type: none;
+
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* ================================= */
+/* MOBILE LINK */
+/* ================================= */
+
+.nav-menu-list-mobile .custom-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+
+  color: #5a5a5a;
+
+  height: 100%;
+}
+
+
+/* ================================= */
+/* MOBILE MENU ITEM */
+/* ================================= */
+
+.nav-menu-item-mobile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+  padding: 8px 12px;
+
+  cursor: pointer;
+
+  text-decoration: none;
+}
+
+.nav-menu-items-mobile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+  padding: 8px 12px;
+
+  cursor: pointer;
+
+  text-decoration: none;
+}
+
+
+/* ================================= */
+/* MOBILE ICONS */
+/* ================================= */
+
+.icon-grey {
+  fill: #5a5a5a;
+}
+
+.nav-bar-img {
+  width: 24px;
+  height: 24px;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+
+/* ================================= */
+/* DESKTOP LOGOUT BUTTON */
+/* ================================= */
+
+.logout-desktop-btn {
+  font-family: 'Roboto', sans-serif;
+
+  font-weight: 600;
+  font-size: 12px;
+
+  padding: 9px 16px;
+
+  color: #ffffff;
+  background-color: #32cd32;
+
+  border: none;
+  border-radius: 5px;
+
+  margin-left: 14px;
+
+  cursor: pointer;
+  outline: none;
+
+  transition: background-color 0.2s ease,
+              transform 0.2s ease;
+}
+
+.logout-desktop-btn:hover {
+  background-color: #28a928;
+  transform: translateY(-1px);
+}
+
+@media screen and (max-width: 767px) {
+  .logout-desktop-btn {
+    display: none;
+  }
+}
+
+
+/* ================================= */
+/* MOBILE LOGOUT BUTTON */
+/* ================================= */
+
+.nav-mobile-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: none;
+
+  padding: 6px;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  outline: none;
+}
+
+@media screen and (min-width: 768px) {
+  .nav-mobile-btn {
+    display: none;
+  }
+}
+
+
+/* ================================= */
+/* CART BADGE */
+/* ================================= */
+
+.cart-count-badge {
+  background-color: #bfdbfe;
+
+  color: #32cd32;
+
+  font-family: 'Roboto', sans-serif;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  border-radius: 50%;
+
+  padding: 2px 5px;
+
+  margin-left: 8px;
+}
+
+@media screen and (min-width: 768px) {
+  .cart-count-badge {
+    background-color: #e6f6ff;
+  }
+}
+
+
+/* ================================= */
+/* SMALL MOBILE */
+/* ================================= */
+
+@media screen and (max-width: 480px) {
+  .project-title-nav {
+    font-size: 2rem;
+  }
+
+  .nav-content {
+    padding: 12px 15px;
+  }
+
+  .nav-menu-list-mobile {
+    height: 60px;
+  }
+
+  .nav-menu-item-mobile,
+  .nav-menu-items-mobile {
+    padding: 6px 10px;
+  }
+
+  .nav-bar-img {
+    width: 22px;
+    height: 22px;
+  }
+}

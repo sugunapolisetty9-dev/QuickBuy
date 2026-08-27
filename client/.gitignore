@@ -1,0 +1,27 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+mongodb+srv://yadalayesubabu9_db_user:N3EUL02rrzMuseKP@cluster0.yqbsce8.mongodb.net/?appName=Cluster0
+mongodb+srv://vigneshakula230:vignesh230@cluster0.4qfmq.mongodb.net/QuickBuy?retryWrites=true&w=majority&appName=Cluster0
